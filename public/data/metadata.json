@@ -1,0 +1,280 @@
+{
+  "crs": {
+    "code": "EPSG:32750",
+    "name": "WGS 84 / UTM zone 50S",
+    "proj4": "+proj=utm +zone=50 +south +datum=WGS84 +units=m +no_defs"
+  },
+  "sceneOriginUtm": [
+    467273.0354661899,
+    9892437.739082154
+  ],
+  "sceneOriginWgs84": [
+    116.7058502,
+    -0.9731357
+  ],
+  "areaCenterUtm": [
+    467645.354,
+    9892496.3718
+  ],
+  "areaCenterWgs84": [
+    116.7091966,
+    -0.9726055
+  ],
+  "rasters": {
+    "dtm": {
+      "file": "data/dtm_web.tif",
+      "sourceFile": "dtm.tif",
+      "width": 1141,
+      "height": 1210,
+      "sourceDimensions": [
+        18252,
+        19366
+      ],
+      "sourceResolution": [
+        0.25,
+        0.25
+      ],
+      "webResolution": [
+        3.9991,
+        4.0012
+      ],
+      "boundsUtm": [
+        464991.5354661899,
+        9890016.989082154,
+        469554.5354661899,
+        9894858.489082154
+      ],
+      "boundsWgs84": [
+        116.6853422,
+        -0.9950347,
+        116.7263579,
+        -0.9512364
+      ],
+      "nodata": -32767.0,
+      "min": -0.05219379439949989,
+      "max": 100.15409851074219,
+      "mean": 25.92405128479004
+    },
+    "dsm": {
+      "file": "data/dsm_web.tif",
+      "sourceFile": "dsm.tif",
+      "width": 1141,
+      "height": 1210,
+      "sourceDimensions": [
+        18252,
+        19366
+      ],
+      "sourceResolution": [
+        0.25,
+        0.25
+      ],
+      "webResolution": [
+        3.9991,
+        4.0012
+      ],
+      "boundsUtm": [
+        464991.5354661899,
+        9890016.989082154,
+        469554.5354661899,
+        9894858.489082154
+      ],
+      "boundsWgs84": [
+        116.6853422,
+        -0.9950347,
+        116.7263579,
+        -0.9512364
+      ],
+      "nodata": -32767.0,
+      "min": 0.5609955787658691,
+      "max": 115.40010833740234,
+      "mean": 29.610946655273438
+    },
+    "orthofoto": {
+      "overview": "data/ortho_overview.webp",
+      "tiles": [
+        {
+          "id": "q00",
+          "row": 0,
+          "col": 0,
+          "file": "data/ortho_tiles/q00.webp",
+          "width": 2560,
+          "height": 2969,
+          "boundsUtm": [
+            466169.72,
+            9892496.3718,
+            467645.354,
+            9894207.9828
+          ]
+        },
+        {
+          "id": "q01",
+          "row": 0,
+          "col": 1,
+          "file": "data/ortho_tiles/q01.webp",
+          "width": 2560,
+          "height": 2969,
+          "boundsUtm": [
+            467645.354,
+            9892496.3718,
+            469120.988,
+            9894207.9828
+          ]
+        },
+        {
+          "id": "q10",
+          "row": 1,
+          "col": 0,
+          "file": "data/ortho_tiles/q10.webp",
+          "width": 2560,
+          "height": 2969,
+          "boundsUtm": [
+            466169.72,
+            9890784.7608,
+            467645.354,
+            9892496.3718
+          ]
+        },
+        {
+          "id": "q11",
+          "row": 1,
+          "col": 1,
+          "file": "data/ortho_tiles/q11.webp",
+          "width": 2560,
+          "height": 2969,
+          "boundsUtm": [
+            467645.354,
+            9890784.7608,
+            469120.988,
+            9892496.3718
+          ]
+        }
+      ],
+      "sourceFile": "orthofoto.tif",
+      "sourceDimensions": [
+        57868,
+        67122
+      ],
+      "sourceResolution": [
+        0.051,
+        0.051
+      ],
+      "webDimensions": [
+        5120,
+        5938
+      ],
+      "webResolution": [
+        0.5764,
+        0.5765
+      ],
+      "boundsUtm": [
+        466169.72,
+        9890784.7608,
+        469120.988,
+        9894207.9828
+      ],
+      "boundsWgs84": [
+        116.6959323,
+        -0.9880895,
+        116.7224607,
+        -0.9571214
+      ]
+    },
+    "hillshade": {
+      "file": "data/hillshade_web.tif",
+      "sourceFile": "Hillshade_05m_filled.tif",
+      "width": 1750,
+      "height": 2000,
+      "sourceDimensions": [
+        7000,
+        8000
+      ],
+      "sourceResolution": [
+        0.5,
+        0.5
+      ],
+      "webResolution": [
+        2.0,
+        2.0
+      ],
+      "boundsUtm": [
+        466100.0,
+        9890700.0,
+        469600.0,
+        9894700.0
+      ],
+      "boundsWgs84": [
+        116.6953056,
+        -0.9888563,
+        116.7267664,
+        -0.9526703
+      ],
+      "nodata": 0.0,
+      "min": 1.0,
+      "max": 255.0,
+      "mean": 171.2495759756744
+    },
+    "slope": {
+      "file": "data/slope_web.tif",
+      "sourceFile": "Slope_deg_05m_filled.tif",
+      "width": 1750,
+      "height": 2000,
+      "sourceDimensions": [
+        7000,
+        8000
+      ],
+      "sourceResolution": [
+        0.5,
+        0.5
+      ],
+      "webResolution": [
+        2.0,
+        2.0
+      ],
+      "boundsUtm": [
+        466100.0,
+        9890700.0,
+        469600.0,
+        9894700.0
+      ],
+      "boundsWgs84": [
+        116.6953056,
+        -0.9888563,
+        116.7267664,
+        -0.9526703
+      ],
+      "nodata": -9999.0,
+      "min": 0.0,
+      "max": 82.92915344238281,
+      "mean": 13.094865798950195
+    },
+    "landcover": {
+      "file": "data/landcover_web.tif",
+      "sourceFile": "orthofoto.tif + dsm.tif - dtm.tif + Slope_deg_05m_filled.tif",
+      "width": 1476,
+      "height": 1712,
+      "webResolution": [
+        1.9995,
+        1.9995
+      ],
+      "boundsUtm": [
+        466169.72,
+        9890784.7608,
+        469120.988,
+        9894207.9828
+      ],
+      "boundsWgs84": [
+        116.6959323,
+        -0.9880895,
+        116.7224607,
+        -0.9571214
+      ],
+      "nodata": 0,
+      "stats": {
+        "vegetasiPct": 47.5,
+        "tubuhAirPct": 0.5,
+        "lahanTerbukaPct": 19.3,
+        "lahanTerbangunPct": 32.7
+      }
+    }
+  }
+}

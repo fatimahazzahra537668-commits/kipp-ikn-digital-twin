@@ -1,0 +1,139 @@
+{
+  "notes": "Seluruh model GLB telah digeoreferensikan ke EPSG:32750 (WGS 84 / UTM zone 50S) berdasarkan DSM-DTM (nDSM) dan Orthofoto KIPP IKN. Setiap parameter dapat disesuaikan ulang melalui file ini atau panel Kalibrasi GLB di antarmuka web.",
+  "lods": {
+    "LOD1": [
+      {
+        "id": "lod1_kipp",
+        "url": "data/models/lod1.glb",
+        "label": "Bangunan KIPP (80 Fitur)",
+        "georefStatus": "Terkalibrasi terhadap nDSM (83/83 mesh cocok, median dz=1.00m)",
+        "originEasting": 466049.54,
+        "originNorthing": 9891247.99,
+        "elevationOffset": 0.0,
+        "rotationDeg": 0.0,
+        "scale": 1.0,
+        "snapEachMeshToDtm": true
+      },
+      {
+        "id": "lod1_ikn",
+        "url": "data/models/lod1_ikn.glb",
+        "label": "Istana Negara / IKN (LOD 1)",
+        "georefStatus": "Terkalibrasi ke Istana Negara (target 466350.34, 9893872.98, 92.9% nDSM)",
+        "originEasting": 466378.0,
+        "originNorthing": 9893875.0,
+        "elevationOffset": -0.2,
+        "rotationDeg": 356.0,
+        "scale": 1.0,
+        "centerModelPivot": true
+      }
+    ],
+    "LOD2": [
+      {
+        "id": "lod2_gereja",
+        "url": "data/models/lod2_gereja.glb",
+        "label": "Gereja Katolik IKN (LOD 2)",
+        "georefStatus": "Terkalibrasi ke tapak Gereja Katolik (target 468756.09, 9891602.94)",
+        "originEasting": 468762.0,
+        "originNorthing": 9891610.0,
+        "elevationOffset": 0.0,
+        "rotationDeg": 358.0,
+        "scale": 1.0,
+        "centerModelPivot": true
+      },
+      {
+        "id": "lod2_ikn",
+        "url": "data/models/lod2_ikn.glb",
+        "label": "Istana Negara / IKN (LOD 2)",
+        "georefStatus": "Terkalibrasi ke Istana Negara (target 466350.34, 9893872.98)",
+        "originEasting": 466381.34,
+        "originNorthing": 9893878.98,
+        "elevationOffset": -0.2,
+        "rotationDeg": 357.0,
+        "scale": 1.0,
+        "centerModelPivot": true
+      },
+      {
+        "id": "lod2_masjid",
+        "url": "data/models/lod2_masjid.glb",
+        "label": "Masjid Negara IKN (LOD 2)",
+        "georefStatus": "Terkalibrasi ke kompleks Masjid Negara & Menara (target 468991.57, 9891780.18)",
+        "originEasting": 468891.0,
+        "originNorthing": 9891837.5,
+        "elevationOffset": 0.0,
+        "rotationDeg": 1.0,
+        "scale": 1.0,
+        "centerModelPivot": true
+      },
+      {
+        "id": "lod2_perumahan",
+        "url": "data/models/lod2_perumahan.glb",
+        "label": "Perumahan RTJM IKN (LOD 2)",
+        "georefStatus": "Terkalibrasi ke klaster Perumahan RTJM (target 467015.94, 9892312.98)",
+        "originEasting": 466376.0,
+        "originNorthing": 9891934.0,
+        "elevationOffset": 0.0,
+        "rotationDeg": -0.5,
+        "scale": 1.0,
+        "centerModelPivot": false,
+        "ignoreNodeNames": [
+          "Assembly-1"
+        ],
+        "snapClustersToDtm": true
+      }
+    ],
+    "LOD3": [
+      {
+        "id": "lod3_gereja",
+        "url": "data/models/lod3_gereja.glb",
+        "label": "Gereja Katolik IKN (LOD 3)",
+        "georefStatus": "Terkalibrasi ke tapak Gereja Katolik (target 468756.09, 9891602.94)",
+        "originEasting": 468763.09,
+        "originNorthing": 9891609.94,
+        "elevationOffset": 0.0,
+        "rotationDeg": 358.0,
+        "scale": 1.0,
+        "centerModelPivot": true
+      },
+      {
+        "id": "lod3_ikn",
+        "url": "data/models/lod3_ikn.glb",
+        "label": "Istana Negara / IKN (LOD 3)",
+        "georefStatus": "Terkalibrasi ke Istana Negara (target 466350.34, 9893872.98)",
+        "originEasting": 466381.34,
+        "originNorthing": 9893878.98,
+        "elevationOffset": -0.2,
+        "rotationDeg": 357.0,
+        "scale": 1.0,
+        "centerModelPivot": true,
+        "ignoreNodeNames": [
+          "Assembly-1"
+        ]
+      },
+      {
+        "id": "lod3_masjid",
+        "url": "data/models/lod3_masjid.glb",
+        "label": "Masjid Negara IKN (LOD 3)",
+        "georefStatus": "Terkalibrasi ke kompleks Masjid Negara & Menara (target 468991.57, 9891780.18)",
+        "originEasting": 468891.0,
+        "originNorthing": 9891838.0,
+        "elevationOffset": 0.0,
+        "rotationDeg": 1.0,
+        "scale": 1.0,
+        "centerModelPivot": true
+      },
+      {
+        "id": "lod3_perumahan",
+        "url": "data/models/lod3_perumahan.glb",
+        "label": "Perumahan RTJM IKN (LOD 3)",
+        "georefStatus": "Terkalibrasi ke klaster Perumahan RTJM (target 467015.94, 9892312.98)",
+        "originEasting": 466376.0,
+        "originNorthing": 9891934.0,
+        "elevationOffset": 0.0,
+        "rotationDeg": -0.5,
+        "scale": 1.0,
+        "centerModelPivot": false,
+        "snapClustersToDtm": true
+      }
+    ]
+  }
+}

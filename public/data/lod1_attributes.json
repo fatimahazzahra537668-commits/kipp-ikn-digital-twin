@@ -1,0 +1,4 @@
+{
+  "_info": "Tabel atribut opsional untuk fitur lod1.glb (berdasarkan featureIdx 0..79). Isi nama dan jenis per featureIdx apabila diperlukan; atribut ID/layerId otomatis dibaca dari GLB.",
+  "features": {}
+}
